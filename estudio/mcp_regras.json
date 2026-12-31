@@ -1,0 +1,20 @@
+{
+  "_como_usar": "Este arquivo so muda o TEXTO das regras que a tela e a IA leem. O que nao pode continua travado no codigo (mcp_forja.py), esteja escrito aqui ou nao.",
+  "pode": [
+    "Ver as IAs do Forja e o que cada uma faz.",
+    "Pedir imagem, vídeo, narração e música.",
+    "Deixar vários pedidos seguidos na fila (a placa faz um por vez).",
+    "Acompanhar cada trabalho e ver a imagem pronta.",
+    "Copiar o resultado para uma pasta sua (é cópia, o original fica).",
+    "Cancelar um trabalho em andamento que a própria IA pediu."
+  ],
+  "nao_pode": [
+    "Apagar, remover ou esvaziar a lixeira. Nada some do seu painel.",
+    "Instalar, desinstalar ou atualizar IA, motor ou o Forja.",
+    "Ligar ou desligar motor. Quem liga é você, no painel.",
+    "Mexer em conta, senha, chave, plano ou configuração.",
+    "Usar o que é pago na nuvem (ElevenLabs).",
+    "Cancelar ou mudar trabalho que não foi ela que pediu.",
+    "Funcionar sem você estar logado, ou de fora deste computador."
+  ]
+}

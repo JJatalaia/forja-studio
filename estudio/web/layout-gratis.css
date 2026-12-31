@@ -1,0 +1,28 @@
+/* 28/12/2026: ajustes do layout novo na versão grátis. */
+/* o app.js põe o foco no título ao trocar de tela (leitor de tela); a moldura azul não precisa aparecer */
+h1[tabindex="-1"]:focus { outline: none; }
+/* Serviços: um embaixo do outro, padrão */
+#forjaFornos .maq-rot-bt { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+/* 28/12 (dono): o botão grande 'Ligar imagem e vídeo' repetia o 'Ligar' da linha do serviço. Fica só a linha. */
+#forjaFornos .servicos-grupos { display: none; }
+#forjaFornos .servicos-grupos .bt-ligar { width: 100%; }
+#forjaFornos #maqServ { display: flex; flex-direction: column; gap: 8px; }
+#forjaFornos #maqServ .servico { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 10px;
+  width: 100%; box-sizing: border-box; margin: 0; padding: 9px 12px; white-space: normal;
+  border: 1px solid rgba(255,255,255,.08); border-radius: 10px; background: rgba(255,255,255,.03); }
+#forjaFornos #maqServ .servico-nome { min-width: 0; line-height: 1.3; }
+#forjaFornos #maqServ .servico { grid-template-areas: 'p n b' 'p e b'; row-gap: 1px; }
+#forjaFornos #maqServ .servico > .ponto { grid-area: p; }
+#forjaFornos #maqServ .servico-nome { grid-area: n; }
+#forjaFornos #maqServ .servico-lado { display: contents; }
+#forjaFornos #maqServ .servico-estado { grid-area: e; font-size: 11.5px; justify-self: start; text-align: left; }
+#forjaFornos #maqServ .servico-lado > button { grid-area: b; }
+#forjaFornos #maqServ .servico > :not(.ponto):not(.servico-nome):not(.servico-lado) { grid-column: 1 / -1; grid-row: 3; }
+#forjaFornos .bt-ligar, #forjaFornos .bt-desligar, #forjaFornos .texto-acoes > button, #forjaFornos .liberar .bt-sec {
+  min-height: 36px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box; }
+#forjaFornos #maqServ .bt-ligar, #forjaFornos #maqServ .bt-desligar { min-width: 96px; }
+#forjaFornos .texto-acoes { display: flex; flex-direction: column; gap: 8px; margin: 8px 0; }
+#forjaFornos .texto-acoes > button { width: 100%; }
+#forjaFornos .liberar .bt-sec { width: 100%; }
+#forjaFornos > .maq-linha + .maq-linha, #forjaFornos > #maqFila, #forjaFornos > .liberar {
+  margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.07); }

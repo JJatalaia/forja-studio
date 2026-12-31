@@ -1,0 +1,5 @@
+{
+ "versao": "2026.12.31.1",
+ "notas": "Conserto: em alguns Windows a instalacao do motor parava com o erro 'LZMA codec is unsupported'. Agora o painel resolve sozinho. Se aconteceu com voce, abra o Forja de novo e clique em Instalar o motor: o que ja baixou e aproveitado.",
+ "publicada_em": "31/12/2026 00:43"
+}
